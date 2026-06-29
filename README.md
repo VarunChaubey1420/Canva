@@ -72,12 +72,6 @@ https://varunchaubey1420.github.io/canva-clone/
 
 ---
 
-## 📸 Preview
-
-> Add screenshots or a short GIF of the homepage here.
-
----
-
 ## ⚠️ Disclaimer
 
 This project was created solely for educational and portfolio purposes.
