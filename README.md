@@ -1,77 +1,97 @@
-# Canva Homepage Clone (HTML + CSS)
+# 🎨 Canva Homepage Clone
 
-This project is a **responsive front-end clone of the Canva homepage**, created using **only HTML and CSS** as part of a college web development assignment.
+A pixel-inspired recreation of the Canva homepage built using **HTML5** and **CSS3**. This project focuses on replicating Canva's modern user interface while strengthening core front-end development skills such as responsive layouts, component structuring, and clean visual design.
 
-The goal of this project was not to build a functional replica, but to **visually and structurally replicate Canva’s UI layout**, focusing on:
-- Layout systems
-- Responsive design
-- Modern UI patterns
+Originally developed as a college web development project, the goal was to create a polished and responsive landing page without using JavaScript or CSS frameworks.
 
 ---
 
-## 🔧 Tech Stack
+## 🚀 Features
 
-- HTML5
-- CSS3 (Flexbox & Grid)
-- Google Fonts (Poppins)
-- Font Awesome Icons
-
-> ❌ No JavaScript  
-> ❌ No frameworks (Bootstrap, Tailwind, etc.)
+* Responsive navigation bar with hamburger menu
+* Hero section featuring embedded video
+* Explore section with horizontal scrolling cards
+* AI Image Generator showcase
+* Business features section with responsive card layout
+* Templates gallery with hover animations
+* Modern footer design
+* Clean typography and spacing inspired by Canva
+* Optimized for desktop, tablet, and mobile devices
 
 ---
 
-## ✨ Key Features
+## 🛠️ Tech Stack
 
-- Fully responsive navigation bar with hamburger menu
-- Hero section with embedded video
-- Explore section with:
-  - Category bar
-  - Horizontal scroll cards
-  - Screenshot-based cards (cropped responsively)
-- AI Image Generator section
-- Business Features section with:
-  - Horizontally scrollable cards (desktop & mobile)
-  - Images anchored at the bottom of cards
-- Templates gallery with hover effects
-- Responsive footer layout
-- Clean typography and spacing inspired by Canva
+* HTML5
+* CSS3
+* Flexbox
+* CSS Grid
+* Google Fonts (Poppins)
+* Font Awesome
+
+> **Note:** This project intentionally uses **only HTML and CSS** to demonstrate strong front-end fundamentals without relying on JavaScript or UI frameworks.
 
 ---
 
 ## 📱 Responsive Design
 
-The website adapts seamlessly across:
-- Desktop
-- Laptop
-- Tablet
-- Mobile devices
+The layout has been carefully optimized for:
 
-Modern UI techniques used:
-- CSS Grid for layouts
-- Flexbox for alignment
-- `object-fit: cover` for responsive image cropping
-- Scroll snapping for horizontal sections
+* 🖥️ Desktop
+* 💻 Laptop
+* 📱 Tablet
+* 📲 Mobile
+
+Techniques used include:
+
+* CSS Grid
+* Flexbox
+* Responsive typography
+* `object-fit: cover`
+* Horizontal scrolling sections
+* Hover transitions and animations
+
+---
+
+## 🎯 Learning Objectives
+
+This project helped strengthen my understanding of:
+
+* Semantic HTML structure
+* Responsive web design
+* CSS Flexbox & Grid
+* Modern landing page layouts
+* Component-based styling
+* UI recreation from an existing product
+
+---
+
+## 🌐 Live Demo
+
+https://varunchaubey1420.github.io/canva-clone/
+
+---
+
+## 📸 Preview
+
+> Add screenshots or a short GIF of the homepage here.
 
 ---
 
 ## ⚠️ Disclaimer
 
-This project is created **strictly for educational purposes**.
+This project was created solely for educational and portfolio purposes.
 
-- Canva is a registered trademark of Canva Pty Ltd.
-- All logos, names, and branding belong to their respective owners.
-- This project is **not affiliated with or endorsed by Canva**.
+Canva is a registered trademark of Canva Pty Ltd. All logos, branding, and visual assets belong to their respective owners. This project is not affiliated with, sponsored by, or endorsed by Canva.
 
 ---
 
 ## 👨‍💻 Author
 
-**Varun Chaubey**  
-College Web Development Project  
-2025
+**Varun Chaubey**
+
+Computer Science Student • Frontend Developer • UI Enthusiast
 
 ---
 
-⭐ If you’re reviewing this project:  
-It demonstrates strong fundamentals of **HTML structure, CSS layout systems, and responsive design principles**.
+⭐ If you found this project interesting, consider giving it a star!
